@@ -1,6 +1,6 @@
 Tailor expects two things in general for any application to work.
 
-1. The Final JavaScript bundle should be in AMD(Asynchronous module definition).
+1. The Final JavaScript bundle should be in AMD(Asynchronous module definition) or UMD(Universal Module Definition).
 2.  The Fragment endpoint delivering the content must send the JS/CSS bundles in the `response Link Headers`. 
 ```js
 response.writeHead(200, {
