@@ -45,7 +45,7 @@ If your application is using Webpack to bundle the final JavaScript, then just c
 
 ### Code Splitting
 
-If the SPA takes advantage of Webpack's code splitting technique using `require.ensure` to lazy load views, then don't forget to include the public path setting since the URL is not handled by the application anymore. 
+If the SPA takes advantage of Webpack's code splitting technique using `require.ensure` to lazy load views, then don't forget to update the `publicPath` setting since the URL is not handled by the application anymore. 
 
 ```js
  const conf = {
