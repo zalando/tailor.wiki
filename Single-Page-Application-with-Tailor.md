@@ -63,5 +63,5 @@ If the SPA takes advantage of Webpack's code splitting technique using `require.
 ## Pros
 
 + Single page application with cross functional teams. 
-+ Framework agnostic model (Your application can use multiple frameworks on a Single page.. But Please don't. You will be shipping crazy amount of JS)
++ Framework agnostic model (The application can use multiple frameworks on a Single page.. But Please don't. You will be shipping crazy amount of JS)
 
