@@ -1,7 +1,7 @@
 Tailor expects two things in general for any application to work.
 
 1. The Final JavaScript bundle should be in AMD(Asynchronous module definition) or UMD(Universal Module Definition).
-2.  The Fragment endpoint delivering the content must send the JS/CSS bundles in the `response Link Headers`. 
+2. The Fragment endpoint delivering the content must send the JS/CSS bundles in the `response Link Headers`. 
 ```js
 response.writeHead(200, {
     'Link': `<${fragmentUrl}/bundle.css>; rel="stylesheet",` +
@@ -23,8 +23,8 @@ response.writeHead(200, {
 </head>
 <body>
    <fragment src="http://header.domain.com"></fragment> // Team Header
-   <fragment primary src="spa.example.com"></fragment> // Your Single Page application is hosted here (Some other team)
-   <fragment async src="footer.example.com"></fragment> // Team Footer
+   <fragment primary src="spa.domain.com"></fragment> // Your Single Page application is hosted here (Some other team)
+   <fragment async src="footer.domain.com"></fragment> // Team Footer
 </body>
 </html>
 ```
@@ -35,7 +35,7 @@ If your application is using Webpack to bundle the final JavaScript, then just c
 
 ```js
  const conf = {
-  entry: 'entry.js' // same as before
+  entry: 'index.js'
   output: {
     filename: 'bundle.js',
     libraryTarget: 'amd' // 'umd' also works
@@ -49,7 +49,7 @@ If the SPA takes advantage of Webpack's code splitting technique using `require.
 
 ```js
  const conf = {
-  entry: 'entry.js' // same as before
+  entry: 'index.js'
   output: {
     filename: 'bundle.js',
     libraryTarget: 'amd',
@@ -58,4 +58,10 @@ If the SPA takes advantage of Webpack's code splitting technique using `require.
  }
 ```
 
+** Note: ** Send only the initial `bundle.js` in the Link Headers to tailor.
+
+## Pros
+
++ Single page application with cross functional teams. 
++ Framework agnostic model (Your application can use multiple frameworks on a Single page.. But Please don't. You will be shipping crazy amount of JS)
 
