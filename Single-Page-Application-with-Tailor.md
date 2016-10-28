@@ -58,7 +58,7 @@ If the SPA takes advantage of Webpack's code splitting technique using `require.
  }
 ```
 
-** Note: ** Send only the initial `bundle.js` in the Link Headers to tailor.
+**Note:** Send only the initial `bundle.js` in the Link Headers to tailor.
 
 ## Pros
 
