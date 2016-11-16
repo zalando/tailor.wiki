@@ -1,3 +1,5 @@
+An example Single Page Application with tailor is present [here](https://github.com/vigneshshanmugam/tailor-spa).
+
 Tailor expects two things in general for any application to work.
 
 1. The Final JavaScript bundle should be in AMD(Asynchronous module definition) or UMD(Universal Module Definition).
